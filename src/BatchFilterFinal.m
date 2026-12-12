@@ -2,7 +2,7 @@ clear; close all; clc;
 
 % Load the file for the Preliminary OD
 % Read a file in text mode
-% For the simulated generated observation data: observations_1.csv
+% For the simulated generated observation data: data test/observations_1.csv
 filepath = 'raw data/ASTE583_Project_LTB_Measurements_0-6D_Truth.csv';
 f = fopen(filepath, 'rt');
 
@@ -33,7 +33,7 @@ end
 fclose(f);
 
 % Load the data for the rest of the days
-% For the simulated generated observation data: observations_2.csv
+% For the simulated generated observation data: data test/observations_2.csv
 filepath2 = 'raw data/ASTE583_Project_LTB_Measurements_6D-14D_Truth.csv';
 f2 = fopen(filepath2, 'rt');
 

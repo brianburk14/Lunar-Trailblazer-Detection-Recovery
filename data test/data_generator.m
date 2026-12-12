@@ -365,9 +365,9 @@ range_rate_all = [range_rate_1; range_rate_2];
 
 % Arrange into a table and export to a text file
 t_object_1 = table(TIME_OBS_1', STATION_ID_1', RHO_DOT_OBS_1', 'VariableNames', {'Time (s)','Station ID', 'Range Rate (km/s)'});
-writetable(t_object_1, './data test/observations_1.csv');
+writetable(t_object_1, './data test/observations_1.csv', 'WriteMode', 'overwrite');
 t_object_2 = table(TIME_OBS_2', STATION_ID_2', RHO_OBS_2', RHO_DOT_OBS_2', 'VariableNames', {'Time (s)','Station ID', 'Range (km)', 'Range Rate (km/s)'});
-writetable(t_object_2, './data test/observations_2.csv');
+writetable(t_object_2, './data test/observations_2.csv', 'WriteMode', 'overwrite');
 
 function dXdt = EoM(t, X, ET0, mu_SUN, mu_EARTH, pSRP, A_SC, rho_r, m)
     % Earth emphemeris and taking the sun's motion relative to Earth to get r31

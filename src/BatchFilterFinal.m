@@ -2,6 +2,7 @@ clear; close all; clc;
 
 % Load the file for the Preliminary OD
 % Read a file in text mode
+% For the simulated generated observation data: observations_1.csv
 filepath = 'raw data/ASTE583_Project_LTB_Measurements_0-6D_Truth.csv';
 f = fopen(filepath, 'rt');
 
@@ -32,6 +33,7 @@ end
 fclose(f);
 
 % Load the data for the rest of the days
+% For the simulated generated observation data: observations_2.csv
 filepath2 = 'raw data/ASTE583_Project_LTB_Measurements_6D-14D_Truth.csv';
 f2 = fopen(filepath2, 'rt');
 
@@ -62,6 +64,7 @@ while ischar(tline2)
 end
 fclose(f2);
 
+% Comment this block of code out for the simulated observation data
 % In the raw data, there are spikes at two data points that we want to
 % ignore
 ignored_data_points = [61, 1627];
@@ -148,6 +151,7 @@ P0_bar = diag([sigma_r^2, sigma_r^2, sigma_r^2, sigma_v^2, sigma_v^2, sigma_v^2,
 tol = 1E-10;
 options = odeset('RelTol',tol, 'AbsTol',tol);
 
+% For the simulated observation data, do not downsample (step = 1)
 % Downsample the data to speed up the numerical simulation
 step = 15;
 t = time_from_file(1:step:end);

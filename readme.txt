@@ -24,4 +24,4 @@ KalmanFilterPrelim.m: Around 1 min
 KalmanFilterFinal.m: Around 2 min
 ManeuExec.m: Around 2 min
 
-The KalmanFilterFinal.m generates the data in the exported data folder, so it needs to run and generated the data before running ManeuExec.m
+The KalmanFilterFinal.m generates the data in the exported data folder, so it needs to run and generate the data before running ManeuExec.m
